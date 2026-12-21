@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6-DOF Роботска рака</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="ui-panel">
+    <h2>Контроли на раката</h2>
+
+    <div class="control">
+      <label for="baseRot">Основа (base_link_upper): <span id="baseRotVal">0°</span></label>
+      <input type="range" id="baseRot" min="-180" max="180" value="0" />
+    </div>
+
+    <div class="control">
+      <label for="joint1">Зглоб 1 (arm_link_1): <span id="joint1Val">0°</span></label>
+      <input type="range" id="joint1" min="-90" max="90" value="0" />
+    </div>
+
+    <div class="control">
+      <label for="joint2">Зглоб 2 (arm_link_2): <span id="joint2Val">30°</span></label>
+      <input type="range" id="joint2" min="-120" max="120" value="30" />
+    </div>
+
+    <div class="control">
+      <label for="joint3">Зглоб 3 (arm_link_3): <span id="joint3Val">-30°</span></label>
+      <input type="range" id="joint3" min="-120" max="120" value="-30" />
+    </div>
+
+    <div class="control">
+      <label for="gripperRot">Ротација на фаќач (gripper_sleeve): <span id="gripperRotVal">0°</span></label>
+      <input type="range" id="gripperRot" min="-180" max="180" value="0" />
+    </div>
+
+    <div class="control">
+      <label for="gripperOpen">Фаќач (отворање): <span id="gripperOpenVal">20°</span></label>
+      <input type="range" id="gripperOpen" min="0" max="45" value="20" />
+    </div>
+
+    <button id="resetBtn">Ресетирај</button>
+    <p class="hint">Лево копче: ротирај камера • Тркалце: зум • Десно/Shift+влечи: помести</p>
+  </div>
+
+  <div id="canvas-container">
+    <canvas id="sceneCanvas"></canvas>
+  </div>
+
+  <script src="javascript.js"></script>
+</body>
+</html>
